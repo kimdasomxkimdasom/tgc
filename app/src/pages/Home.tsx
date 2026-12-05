@@ -96,6 +96,16 @@ export default function Home() {
         <Star className="absolute right-16 top-3 size-5 text-paper" />
       </a>
 
+      {/* 온라인 캠프: 지금 시각의 짱뚱어해수욕장 + 24시간 모닥불 */}
+      <Link
+        to="/camp"
+        className="grain relative block overflow-hidden rounded-2xl border-2 border-ink bg-gradient-to-b from-[#2f3f80] via-pink to-sunset px-4 py-5 text-paper shadow-[4px_4px_0_var(--color-ink)] transition active:translate-x-1 active:translate-y-1 active:shadow-none"
+      >
+        <span className="absolute -bottom-6 right-6 size-16 rounded-full bg-butter/90 blur-[1px]" aria-hidden="true" />
+        <p className="relative font-display text-[1.7rem] uppercase leading-none">Online Camp</p>
+        <p className="relative mt-1.5 text-xs font-bold">지금 짱뚱어해수욕장, 모닥불 앞으로 →</p>
+      </Link>
+
       <section>
         <SectionTitle en="Today" ko="오늘의 공연" />
         <Placeholder>지금 · 다음 공연이 들어갈 자리</Placeholder>
